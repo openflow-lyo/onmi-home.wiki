@@ -6,4 +6,11 @@ The goal of the onmi project is to is to develop open models, interface specific
 - Wireless xHaul (xHaul)
 - IISOMI (Informal Inter-SDO Open Modeling Initiative)
 
-Each subproject has its own github directory, hence onmi/tapi, onmi/xhaul and onmi/iisomi
+Each subproject has its own github directory, respectively onmi/tapi, onmi/xhaul and onmi/iisomi
+
+Mailing lists are maintained for each subproject.  There are currently 3 mailing lists:
+- onmi-tapi@groups.google.com
+- onmi-xhaul@groups.google.com
+- onmi-iisomi@groups.google.com
+
+These lists are open for participation.
