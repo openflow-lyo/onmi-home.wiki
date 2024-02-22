@@ -6,7 +6,7 @@ The goal of the onmi project is to is to develop open models, interface specific
 - Wireless xHaul (xHaul)
 - IISOMI (Informal Inter-SDO Open Modeling Initiative)
 
-ONMI specifications are listed here.
+ONMI specifications are listed [here](https://github.com/openflow-lyo/onmi/wiki/ONMI-Specifications).
 
 Each subproject has its own github directory, respectively onmi/tapi, onmi/xhaul and onmi/iisomi
 
