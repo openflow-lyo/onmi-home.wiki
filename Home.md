@@ -4,7 +4,7 @@
 
 Welcome to the ONMI wiki!  ONMI stands for Open Network Modeling and Interfaces.  This project stems from the Open Transport Configuration and Control and Open Information Modeling and Tooling projects in the Open Networking Foundation.  Following the merger of ONF and the Linux Foundation, these projects have now been transitioned to the Linux Foundation as ONMI.
 
-The goal of the ONMI project is to is to develop open models, interface specifications and supporting tooling for management and control of transport networks, including optical and wireless technologies.  The onmi project currently includes 3 sub-projects:
+The goal of the ONMI project is to is to develop open models, interface specifications and supporting tooling for management and control of transport networks, including optical and wireless technologies.  The ONMI project currently includes 3 sub-projects:
 
 - Transport API (TAPI)
 - Wireless xHaul (xHaul)
