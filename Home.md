@@ -18,8 +18,8 @@ Each subproject has its own github directory, as linked below:
 - IISOMI to be provided
 
 Mailing lists are maintained for each subproject.  There are currently 3 mailing lists:
-- onmi-tapi@groups.google.com
-- onmi-xhaul@groups.google.com
-- onmi-iisomi@groups.google.com
+- onmi-tapi@groups.google.com or transport-api@opennetworking.org
+- onmi-xhaul@groups.google.com or wireless-transport@opennetworking.org
+- onmi-iisomi@groups.google.com or iisomi@opennetworking.org (tbd)
 
 These lists are open for participation.
